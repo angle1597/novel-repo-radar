@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
-  "total_dedup": 368,
-  "new_repos": 368,
-  "known_total": 368,
+  "total_dedup": 373,
+  "new_repos": 32,
+  "known_total": 400,
   "queries": [
     "ai novel",
     "ai novel writing",
@@ -24,48 +24,48 @@
   ],
   "per_page": 20,
   "requests": 36,
-  "authenticated": false,
+  "authenticated": true,
   "errors": {},
   "top10_by_stars": [
     {
       "full_name": "fighting41love/funNLP",
-      "stars": 84996
+      "stars": 85002
     },
     {
       "full_name": "Dujltqzv/Some-Many-Books",
-      "stars": 27139
+      "stars": 27166
     },
     {
       "full_name": "steven-tey/novel",
-      "stars": 16474
+      "stars": 16475
     },
     {
       "full_name": "Narcooo/inkos",
-      "stars": 11708
+      "stars": 11716
     },
     {
       "full_name": "zenstory-ai/oh-story-claudecode",
-      "stars": 9310
+      "stars": 9329
     },
     {
       "full_name": "lingfengQAQ/webnovel-writer",
-      "stars": 8177
+      "stars": 8184
     },
     {
       "full_name": "ArcReel/ArcReel",
-      "stars": 7489
+      "stars": 7510
     },
     {
       "full_name": "YILING0013/AI_NovelGenerator",
-      "stars": 6614
+      "stars": 6615
     },
     {
       "full_name": "NEKOparapa/AiNiee",
-      "stars": 6606
+      "stars": 6607
     },
     {
       "full_name": "PenglongHuang/chinese-novelist-skill",
-      "stars": 6201
+      "stars": 6222
     }
   ]
 }

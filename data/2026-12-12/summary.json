@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-12",
+  "total_dedup": 355,
+  "new_repos": 23,
+  "known_total": 423,
+  "queries": [
+    "ai novel",
+    "ai novel writing",
+    "novel generator ai",
+    "webnovel ai",
+    "fiction writing ai",
+    "story writing agent llm",
+    "小说生成",
+    "AI小说",
+    "网文 AI 写作",
+    "长篇小说 生成",
+    "novel writing agent",
+    "book writing ai agent"
+  ],
+  "sorts": [
+    "updated",
+    "stars",
+    "created"
+  ],
+  "per_page": 20,
+  "requests": 36,
+  "authenticated": true,
+  "errors": {},
+  "top10_by_stars": [
+    {
+      "full_name": "fighting41love/funNLP",
+      "stars": 85006
+    },
+    {
+      "full_name": "Dujltqzv/Some-Many-Books",
+      "stars": 27187
+    },
+    {
+      "full_name": "steven-tey/novel",
+      "stars": 16475
+    },
+    {
+      "full_name": "Narcooo/inkos",
+      "stars": 11719
+    },
+    {
+      "full_name": "zenstory-ai/oh-story-claudecode",
+      "stars": 9350
+    },
+    {
+      "full_name": "lingfengQAQ/webnovel-writer",
+      "stars": 8185
+    },
+    {
+      "full_name": "ArcReel/ArcReel",
+      "stars": 7546
+    },
+    {
+      "full_name": "YILING0013/AI_NovelGenerator",
+      "stars": 6618
+    },
+    {
+      "full_name": "NEKOparapa/AiNiee",
+      "stars": 6614
+    },
+    {
+      "full_name": "PenglongHuang/chinese-novelist-skill",
+      "stars": 6248
+    }
+  ]
+}

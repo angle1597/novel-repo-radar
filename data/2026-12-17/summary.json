@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "total_dedup": 361,
-  "new_repos": 27,
-  "known_total": 596,
+  "total_dedup": 365,
+  "new_repos": 6,
+  "known_total": 602,
   "queries": [
     "ai novel",
     "ai novel writing",
@@ -33,11 +33,11 @@
     },
     {
       "full_name": "Dujltqzv/Some-Many-Books",
-      "stars": 27400
+      "stars": 27402
     },
     {
       "full_name": "steven-tey/novel",
-      "stars": 16475
+      "stars": 16474
     },
     {
       "full_name": "Narcooo/inkos",
@@ -53,11 +53,11 @@
     },
     {
       "full_name": "ArcReel/ArcReel",
-      "stars": 7621
+      "stars": 7623
     },
     {
       "full_name": "YILING0013/AI_NovelGenerator",
-      "stars": 6661
+      "stars": 6662
     },
     {
       "full_name": "NEKOparapa/AiNiee",
@@ -65,7 +65,7 @@
     },
     {
       "full_name": "PenglongHuang/chinese-novelist-skill",
-      "stars": 6446
+      "stars": 6450
     }
   ]
 }

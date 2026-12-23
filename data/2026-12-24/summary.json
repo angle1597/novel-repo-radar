@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
-  "total_dedup": 361,
-  "new_repos": 17,
-  "known_total": 901,
+  "total_dedup": 362,
+  "new_repos": 6,
+  "known_total": 907,
   "queries": [
     "ai novel",
     "ai novel writing",
@@ -29,7 +29,7 @@
   "top10_by_stars": [
     {
       "full_name": "fighting41love/funNLP",
-      "stars": 85210
+      "stars": 85213
     },
     {
       "full_name": "Dujltqzv/Some-Many-Books",
@@ -53,7 +53,7 @@
     },
     {
       "full_name": "ArcReel/ArcReel",
-      "stars": 7783
+      "stars": 7785
     },
     {
       "full_name": "YILING0013/AI_NovelGenerator",

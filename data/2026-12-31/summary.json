@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
-  "total_dedup": 362,
-  "new_repos": 6,
-  "known_total": 1156,
+  "total_dedup": 365,
+  "new_repos": 15,
+  "known_total": 1171,
   "queries": [
     "ai novel",
     "ai novel writing",
@@ -29,11 +29,11 @@
   "top10_by_stars": [
     {
       "full_name": "fighting41love/funNLP",
-      "stars": 85336
+      "stars": 85342
     },
     {
       "full_name": "Dujltqzv/Some-Many-Books",
-      "stars": 28080
+      "stars": 28100
     },
     {
       "full_name": "steven-tey/novel",
@@ -41,31 +41,31 @@
     },
     {
       "full_name": "Narcooo/inkos",
-      "stars": 11921
+      "stars": 11925
     },
     {
       "full_name": "zenstory-ai/oh-story",
-      "stars": 10066
+      "stars": 10083
     },
     {
       "full_name": "lingfengQAQ/webnovel-writer",
-      "stars": 8312
+      "stars": 8317
     },
     {
       "full_name": "ArcReel/ArcReel",
-      "stars": 7895
+      "stars": 7898
     },
     {
       "full_name": "PenglongHuang/chinese-novelist-skill",
-      "stars": 6887
+      "stars": 6898
     },
     {
       "full_name": "YILING0013/AI_NovelGenerator",
-      "stars": 6754
+      "stars": 6759
     },
     {
       "full_name": "NEKOparapa/AiNiee",
-      "stars": 6687
+      "stars": 6692
     }
   ]
 }
